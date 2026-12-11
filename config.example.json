@@ -1,0 +1,7 @@
+{
+  "telegram": {"token": "", "chat_id": ""},
+  "gemini_key": "",
+  "gemini_model": "gemini-2.5-flash",
+  "anthropic_key": "",
+  "ai_provider": "gemini"
+}

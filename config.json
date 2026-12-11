@@ -1,0 +1,78 @@
+{
+  "telegram": {
+    "token": "9242095476:AAGInbjfEoQwah6S2dmEYU3A2L0R5YcQwpw",
+    "chat_id": -1004372786384,
+    "name": "Ftt_alert_bot"
+  },
+  "tg_owner": 7404893845,
+  "pay_tg_chat": -1003508760630,
+  "pay_tg_name": "FTT-payment > Payment",
+  "pay_tg_thread": 2,
+  "tg_code": {
+    "code": "288049",
+    "until": 1795668287
+  },
+  "levels": [
+    {
+      "id": "amx8sud8q2tpn",
+      "sym": "USDJPY",
+      "kind": "tp",
+      "price": 162.047,
+      "note": "TP1 \u00b7 Swing plan",
+      "on": true,
+      "repeat": false,
+      "owner": "admin",
+      "tg": true,
+      "last": 0,
+      "count": 0
+    },
+    {
+      "id": "cmxh7cl1xv75p",
+      "sym": "XAUUSDc",
+      "kind": "closeall",
+      "price": 3792.978,
+      "note": "close all",
+      "on": true,
+      "repeat": false,
+      "owner": "admin",
+      "tg": false,
+      "last": 0,
+      "count": 0
+    }
+  ],
+  "acc_skip": [
+    "5058937811",
+    "55805916"
+  ],
+  "touch": true,
+  "brk": true,
+  "alerts": {
+    "enabled": true,
+    "symbols": [
+      "XAUUSD"
+    ],
+    "timeframes": [
+      "H1"
+    ],
+    "inds": {
+      "ema20": true,
+      "ema50": true,
+      "sr": false,
+      "rsi": false
+    },
+    "ip": {
+      "ema1": 20,
+      "ema2": 50,
+      "rsiLen": 14,
+      "rsiHi": 70,
+      "rsiLo": 30,
+      "srLen": 4
+    }
+  },
+  "notes": {
+    "XAUUSD": {
+      "text": "hello",
+      "time": 1796794603
+    }
+  }
+}
